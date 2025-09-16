@@ -37,14 +37,16 @@ For this version, I focused on:
 
 ---
 
-## 📂 Project Structure
+## 📂 Project Structure  
 
-spotify-ui-clone/
-├── index.html      # Main HTML file
-├── style.css       # Main stylesheet
-├── responsive.css  # Media queries for responsiveness
-├── script.js       # JavaScript functionality
-└── assets/         # Images, icons, album covers
+### Core Files:
+- `index.html` - Main HTML file
+- `style.css` - Main stylesheet  
+- `responsive.css` - Media queries for responsiveness
+- `script.js` - JavaScript functionality
+
+### Assets:
+- `assets/` - Images, icons, album covers
 
 ---
 
